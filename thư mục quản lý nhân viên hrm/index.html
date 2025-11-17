@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>HRM - Quản lý nhân sự</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>HỆ THỐNG QUẢN LÝ NHÂN SỰ</h1>
+  </header>
+
+  <nav id="main-nav">
+    <button data-route="dashboard">🏠 Trang chủ</button>
+    <button data-route="add-employee">➕ Thêm nhân viên</button>
+    <button data-route="edit-employee">✏️ Sửa nhân viên</button>
+    <button data-route="delete-employee">🗑️ Xóa nhân viên</button>
+    <button data-route="search-employee">🔍 Tìm kiếm</button>
+    <button data-route="department">🏢 Phòng ban</button>
+    <button data-route="position">💼 Vị trí</button>
+    <button data-route="salary">💰 Lương</button>
+    <button data-route="attendance">⏰ Chấm công</button>
+    <button data-route="leave">📅 Nghỉ phép</button>
+    <button data-route="performance">⭐ Hiệu suất</button>
+    <button id="logoutBtn">🚪 Đăng xuất</button>
+  </nav>
+
+  <main id="view-root"></main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
